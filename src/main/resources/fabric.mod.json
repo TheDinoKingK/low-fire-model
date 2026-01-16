@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "low-fire-model",
+	"version": "${version}",
+	"name": "Low Fire Model",
+	"description": "Shrinks the fire model in 3rd person",
+	"authors": [
+		"TheDinoKingK"
+	],
+	"contact": {
+		"homepage": "https://thedinoking.com/",
+		"sources": "https://github.com/TheDinoKingK/low-fire-model"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/low-fire-model/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lowfiremodel.LowFireModel"
+		],
+		"client": [
+			"lowfiremodel.LowFireModelClient"
+		],
+		"modmenu": [
+			"lowfiremodel.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"low-fire-model.mixins.json",
+		{
+			"config": "low-fire-model.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config2": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
