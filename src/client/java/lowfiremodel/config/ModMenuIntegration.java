@@ -2,14 +2,18 @@ package lowfiremodel.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
-import me.shedaniel.autoconfig.AutoConfig;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
+import net.minecraft.client.gui.screens.Screen;
 
 @Environment(EnvType.CLIENT)
 public class ModMenuIntegration implements ModMenuApi {
     @Override
     public ConfigScreenFactory<?> getModConfigScreenFactory() {
-        return parent -> AutoConfig.getConfigScreen(LowFireModelConfig.class, parent).get();
+        return this::createConfigScreen;
+    }
+
+    private Screen createConfigScreen(Screen parent) {
+        return new ConfigScreen(parent);
     }
 }

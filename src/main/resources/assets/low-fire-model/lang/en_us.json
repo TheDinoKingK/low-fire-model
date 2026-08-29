@@ -1,7 +1,6 @@
 {
-  "text.autoconfig.low-fire-model.option.FIRE_HEIGHT": "Fire height",
-  "text.autoconfig.low-fire-model.option.FIRE_WIDTH": "Fire width",
-  "text.autoconfig.low-fire-model.option.FIRE_DEPTH": "Fire depth",
-  "text.autoconfig.low-fire-model.option.FIRE_ADJUSTMENTS": "Adjust fire model",
-  "text.autoconfig.low-fire-model.title": "Low fire model config"
+  "config.height.title": "%s",
+  "config.height": "Fire height",
+  "config.enabled": "Enable mod",
+  "config.title": "Low fire config"
 }

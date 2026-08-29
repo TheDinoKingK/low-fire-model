@@ -1,5 +1,5 @@
 plugins {
-	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'net.fabricmc.fabric-loom' version "${loom_version}" // currently doesn't account for versions older than 26.1, same for the rest of the build script.
 	id 'maven-publish'
 }
 
@@ -83,7 +83,7 @@ jar {
 // configure the maven publication
 publishing {
 	publications {
-		create("mavenJava", MavenPublication) {
+		register("mavenJava", MavenPublication) {
 			artifactId = project.archives_base_name
 			from components.java
 		}

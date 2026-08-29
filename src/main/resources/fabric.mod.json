@@ -9,7 +9,8 @@
 	],
 	"contact": {
 		"homepage": "https://thedinoking.com/",
-		"sources": "https://github.com/TheDinoKingK/low-fire-model"
+		"sources": "https://github.com/TheDinoKingK/low-fire-model",
+		"issues": "https://github.com/TheDinoKingK/low-fire-model/issues"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/low-fire-model/icon.png",
@@ -34,12 +35,19 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.18.4",
-		"minecraft": "~1.21.11",
-		"java": ">=21",
-		"fabric-api": "*",
-		"cloth-config2": "*"
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
 	},
 	"suggests": {
 		"modmenu": "*"
+	},
+	"custom": {
+		"modmenu": {
+			"links": {
+				"modmenu.kofi": "https://ko-fi.com/thedinoking",
+				"modmenu.modrinth": "https://modrinth.com/user/TheDinoKingK"
+			}
+		}
 	}
 }
