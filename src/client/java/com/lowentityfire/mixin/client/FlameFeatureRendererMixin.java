@@ -1,6 +1,6 @@
-package lowfiremodel.mixin.client;
+package com.lowentityfire.mixin.client;
 
-import lowfiremodel.config.Config;
+import com.lowentityfire.config.Config;
 import net.minecraft.client.renderer.feature.FlameFeatureRenderer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

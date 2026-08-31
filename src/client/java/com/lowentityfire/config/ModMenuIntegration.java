@@ -1,4 +1,4 @@
-package lowfiremodel.config;
+package com.lowentityfire.config;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;

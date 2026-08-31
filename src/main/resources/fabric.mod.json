@@ -1,35 +1,32 @@
 {
 	"schemaVersion": 1,
-	"id": "low-fire-model",
+	"id": "low-entity-fire",
 	"version": "${version}",
-	"name": "Low Fire Model",
+	"name": "Low Entity Fire",
 	"description": "Shrinks the fire model in 3rd person",
 	"authors": [
 		"TheDinoKingK"
 	],
 	"contact": {
 		"homepage": "https://thedinoking.com/",
-		"sources": "https://github.com/TheDinoKingK/low-fire-model",
-		"issues": "https://github.com/TheDinoKingK/low-fire-model/issues"
+		"sources": "https://github.com/TheDinoKingK/low-entity-fire",
+		"issues": "https://github.com/TheDinoKingK/low-entity-fire/issues"
 	},
 	"license": "LGPL v2.1",
-	"icon": "assets/low-fire-model/icon.png",
+	"icon": "assets/low-entity-fire/icon.png",
 	"environment": "*",
 	"entrypoints": {
-		"main": [
-			"lowfiremodel.LowFireModel"
-		],
 		"client": [
-			"lowfiremodel.LowFireModelClient"
+			"com.lowentityfire.LowEntityFireClient"
 		],
 		"modmenu": [
-			"lowfiremodel.config.ModMenuIntegration"
+			"com.lowentityfire.config.ModMenuIntegration"
 		]
 	},
 	"mixins": [
-		"low-fire-model.mixins.json",
+		"low-entity-fire.mixins.json",
 		{
-			"config": "low-fire-model.client.mixins.json",
+			"config": "low-entity-fire.client.mixins.json",
 			"environment": "client"
 		}
 	],

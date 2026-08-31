@@ -1,4 +1,4 @@
-package lowfiremodel.config;
+package com.lowentityfire.config;
 
 import com.mojang.serialization.Codec;
 import net.fabricmc.api.EnvType;

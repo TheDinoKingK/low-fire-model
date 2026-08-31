@@ -1,5 +1,5 @@
-package lowfiremodel.config;
-import lowfiremodel.LowFireModel;
+package com.lowentityfire.config;
+import com.lowentityfire.LowEntityFireClient;
 import net.fabricmc.loader.api.FabricLoader;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -11,7 +11,7 @@ public class Config {
     public static boolean ENABLED = true;
     public static int HEIGHT = 75;
 
-    private static final Path CONFIG_PATH = FabricLoader.getInstance().getConfigDir().resolve("lowFireModel.properties");
+    private static final Path CONFIG_PATH = FabricLoader.getInstance().getConfigDir().resolve("low-entity-fire.properties");
 
     public static void write(Properties properties) {
         properties.setProperty("enabled", Boolean.toString(ENABLED));
@@ -31,14 +31,14 @@ public class Config {
             try {
                 Files.createFile(CONFIG_PATH);
             } catch (IOException e) {
-                LowFireModel.LOGGER.error("failed to create config file");
+                LowEntityFireClient.LOGGER.error("failed to create config file");
             }
         }
 
         try {
-            properties.store(Files.newOutputStream(CONFIG_PATH), "lowFireModel config file");
+            properties.store(Files.newOutputStream(CONFIG_PATH), "lowEntityFire config file");
         } catch (IOException e) {
-            LowFireModel.LOGGER.error("failed to write config");
+            LowEntityFireClient.LOGGER.error("failed to write config");
         }
     }
 
@@ -50,14 +50,14 @@ public class Config {
                 Files.createFile(CONFIG_PATH);
                 save();
             } catch (IOException e) {
-                LowFireModel.LOGGER.error("Failed to create config file");
+                LowEntityFireClient.LOGGER.error("Failed to create config file");
             }
         }
 
         try {
             properties.load(Files.newInputStream(CONFIG_PATH));
         } catch (IOException e) {
-            LowFireModel.LOGGER.error("Failed to read config");
+            LowEntityFireClient.LOGGER.error("Failed to read config");
         }
 
         read(properties);

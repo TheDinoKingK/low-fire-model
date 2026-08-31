@@ -1,7 +1,7 @@
 {
 	"required": true,
-	"package": "lowfiremodel.mixin.client",
-	"compatibilityLevel": "JAVA_21",
+	"package": "com.lowentityfire.mixin.client",
+	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"FlameFeatureRendererMixin"
 	],
